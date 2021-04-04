@@ -4,7 +4,7 @@
 
 * Twine Cookbook style?  build site etc.
 
-## Existing Content 
+# # Existing Content 
 
 * South's Notion - has lots of embedded snippets.  How to handle those?
     - 🦆It looks like these got pulled into the md properly and got formatted as regular code snippets. See the snippet here - https://github.com/Liance/Ink-Owlbook/blob/main/Ink-Owlbook.md#how-do-i-alter-variables-and-other-game-stats-in-text
@@ -21,8 +21,8 @@
 ## Indexing vs FAQ
 
 * Are these the same thing? We can also generate an index using nlp / keywords somehow.
- - 🦆 I agree with generating an index using nlp/keywords somehow.
- - 🦆but think we probably need a bespoke FAQ for the simplest questions because some of these questions are targeted at people who wouldn't think to use an index.
+     - 🦆 I agree with generating an index using nlp/keywords somehow.
+     - 🦆but think we probably need a bespoke FAQ for the simplest questions because some of these questions are targeted at people who wouldn't think to use an index.
 
 ## Intended audience
 

@@ -27,7 +27,7 @@
 ## Intended audience
 
 * 🦆 It's probably a good idea to think about who we're trying to help with the owlbook.
-      - 🦆My intended audience was somebody who's touched a scripting language before, but might not be very comfortable with programming yet.
-          - 🦆 Someone who's used something like Twine or ChoiceScript or Ren'Py before, and wants to achieve similar things in Ink quickly (I've partially answered some "how do I do this Twine thing in Ink?" questions in the .md already)
-         - 🦆 Or someone who's technically proficient and knows what they want, and just wants fast scaffolding for basic concepts that get hit a lot in Ink.
-          - 🦆 Did you have any other audiences in mind? Or a different audience in mind altogether?
+     - 🦆My intended audience was somebody who's touched a scripting language before, but might not be very comfortable with programming yet.
+     - 🦆 Someone who's used something like Twine or ChoiceScript or Ren'Py before, and wants to achieve similar things in Ink quickly (I've partially answered some "how do I do this Twine thing in Ink?" questions in the .md already)
+     - 🦆 Or someone who's technically proficient and knows what they want, and just wants fast scaffolding for basic concepts that get hit a lot in Ink.
+     - 🦆 Did you have any other audiences in mind? Or a different audience in mind altogether?

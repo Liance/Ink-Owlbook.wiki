@@ -4,6 +4,10 @@
 
 * Twine Cookbook style?  build site etc.
 
+## Existing Content 
+
+* Jon's Notion - has lots of embedded snippets.  How to handle those?
+
 ## Project Content
 
 * Scrape code from Discord

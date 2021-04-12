@@ -7,3 +7,15 @@ https://www.youtube.com/watch?v=0zDXcVc5zv0
 - Provide common branching structures talked about in the post, talk above
 - Hide any overly complex syntax within the library 
 - Provide basic in-Ink test functions if possible (broad storylet walks to check branching structures
+
+---
+=== Roughs
+
+Every storylet has a knot we optionally direct through for qualities/salience?
+```
+=== Baking_Storylet
+
+   
+= Prereqs
+
+= Effects
